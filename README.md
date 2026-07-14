@@ -2,7 +2,7 @@
 
 **AI-driven mission control that autonomously tracks, predicts, and resolves satellite collision risks across thousands of orbiting assets in real time.**
 
-A live, interactive simulation of a satellite mega-constellation (Starlink/Kuiper-style) that detects conjunction (near-collision) events between satellites and debris, scores collision risk using a probabilistic model, and recommends autonomous avoidance maneuvers — the same class of decision-making a real satellite operations center performs continuously.
+A live, interactive simulation of a satellite mega-constellation (Starlink/Kuiper-style) that detects conjunction (near-collision) events between satellites and debris, scores collision risk using a probabilistic model, and recommends autonomous avoidance maneuvers, the same class of decision-making a real satellite operations center performs continuously.
 
 ---
 
